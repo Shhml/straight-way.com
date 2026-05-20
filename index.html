@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Straight Way Oil & Flour Mill — Premium Kerala coconut oil, freshly milled flour, and authentic spice powders. Traditional craftsmanship, FSSAI certified, daily fresh production in Karulai, Malappuram.">
+    <title>Straight Way Oil & Flour Mill | Cinematic Purity</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Parisienne&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Cinematic Scroll Progress Indicator -->
+    <div class="scroll-progress-container">
+        <div class="scroll-progress-bar" id="scroll-progress"></div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo"><span class="accent-text" style="font-size: 1.4em;">Straight</span> Way</div>
+
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="about.html">About</a>
+                <a href="#products">Products</a>
+                <a href="#faq">FAQ</a>
+                <a href="#contact">Contact</a>
+            </div>
+
+            <div class="nav-right">
+                <!-- Mobile Menu Toggle -->
+                <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle Menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu-overlay" id="mobile-menu">
+        <div class="mobile-nav-links">
+            <a href="#home" class="mobile-link">Home</a>
+            <a href="about.html" class="mobile-link">About</a>
+            <a href="#products" class="mobile-link">Products</a>
+            <a href="#faq" class="mobile-link">FAQ</a>
+            <a href="#contact" class="mobile-link">Contact</a>
+        </div>
+    </div>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/918714348348" class="floating-whatsapp" target="_blank" rel="noopener noreferrer"
+        aria-label="Chat on WhatsApp">
+        <svg viewBox="0 0 24 24" fill="currentColor" width="30px" height="30px">
+            <path
+                d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+        </svg>
+    </a>
+
+    <!-- Hero Section (Scroll Sequence) -->
+    <section class="hero-sequence" id="home">
+        <div class="sticky-container">
+            <canvas id="hero-canvas"></canvas>
+            <div class="warm-overlay"></div>
+
+            <div class="scroll-text-container">
+                <div class="scroll-text step-1 pos-top-left">
+                    <h2 class="feature-title">Rooted in <span class="accent-text">Tradition</span></h2>
+                    <p class="feature-subtitle">Authentic Kerala-style flour milling and coconut oil crafting passed
+                        through generations.</p>
+                </div>
+
+                <div class="scroll-text step-2 pos-bottom-right">
+                    <h2 class="feature-title">Naturally <span class="accent-text">Pure</span> Extraction</h2>
+                    <p class="feature-subtitle">Traditional processing methods that preserve freshness, aroma, and
+                        natural goodness.</p>
+                </div>
+
+                <div class="scroll-text step-3 pos-center">
+                    <h2 class="feature-title" style="font-size: 3.5rem;">Experience <span class="accent-text">True
+                            Purity</span></h2>
+                    <p class="feature-subtitle" style="margin-bottom: 30px;">Premium coconut oil and fresh flour
+                        products crafted with care and authenticity.</p>
+                    <a href="#products" class="btn btn-glow-large" style="pointer-events: auto;">Explore Products</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section" id="about">
+        <div class="container split-layout">
+            <div class="split-left parallax-container fade-right">
+                <div class="parallax-image-wrapper">
+                    <img src="assets/gallery_mill.png" alt="Traditional Kerala Mill Interior" class="parallax-img-inner"
+                        loading="lazy">
+                    <div class="warm-overlay-light"></div>
+                </div>
+                <div class="glass-cards-overlay">
+                    <div class="glass-card g-1">Trusted Local Business</div>
+                    <div class="glass-card g-2">FSSAI Approved</div>
+                    <div class="glass-card g-3">Traditional Kerala Methods</div>
+                    <div class="glass-card g-4">Fresh Daily Production</div>
+                </div>
+            </div>
+            <div class="split-right fade-left">
+                <span class="small-label">ABOUT STRAIGHT WAY</span>
+                <h2 class="cinematic-title-medium">Crafting <span class="accent-text">purity</span> through Kerala’s
+                    <span class="accent-text">timeless</span> milling traditions.
+                </h2>
+                <div class="story-text">
+                    <p>From pure coconut oil to freshly ground flour and authentic spice powders, every product is
+                        crafted with heritage, care, and uncompromising quality.</p>
+                    <p>Our hygienic production process combines traditional Kerala methods with modern food-safety
+                        standards, ensuring freshness, aroma, and natural richness in every product.</p>
+                </div>
+
+                <a href="https://wa.me/918714348348" class="btn btn-outline-large whatsapp-outline">WhatsApp Us</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products-section dark-section" id="products">
+        <div class="container">
+            <div class="section-header reveal-on-scroll">
+                <span class="small-label text-center" style="display: block; margin-bottom: 10px;">OUR COLLECTION</span>
+                <h2 class="cinematic-title-medium text-center"><span class="accent-text">Handcrafted</span> Purity</h2>
+                <p class="text-center subtitle-medium">Premium products milled and extracted daily.</p>
+            </div>
+
+            <div class="products-grid">
+                <!-- Card 1 -->
+                <div class="product-card glass-morphism fade-up delay-1">
+                    <div class="product-image-wrapper">
+                        <span class="organic-badge">Pure Natural</span>
+                        <img src="assets/coconut_oil_premium.png" alt="Pure Kerala Coconut Oil" loading="lazy">
+                    </div>
+                    <div class="product-info">
+                        <h3><span class="accent-text">Pure</span> Coconut Oil</h3>
+                        <p>Cold-pressed, unrefined Kerala coconut oil with a rich, authentic aroma.</p>
+                        <a href="#" class="btn-text">Discover <span class="arrow">→</span></a>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="product-card glass-morphism fade-up delay-2">
+                    <div class="product-image-wrapper">
+                        <span class="organic-badge">Freshly Milled</span>
+                        <img src="assets/gallery_packaging.png" alt="Premium Wheat and Rice Flour" loading="lazy">
+                    </div>
+                    <div class="product-info">
+                        <h3><span class="accent-text">Premium</span> Flours</h3>
+                        <p>Stone-ground whole wheat, rice, and coconut flour retaining all essential nutrients.</p>
+                        <a href="#" class="btn-text">Discover <span class="arrow">→</span></a>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="product-card glass-morphism fade-up delay-3">
+                    <div class="product-image-wrapper">
+                        <span class="organic-badge">Aromatic</span>
+                        <img src="assets/gallery_raw_materials.png" alt="Authentic Kerala Spice Powders" loading="lazy">
+                    </div>
+                    <div class="product-info">
+                        <h3><span class="accent-text">Kerala</span> Spices</h3>
+                        <p>Chilli, turmeric, coriander, and traditional curry powders ground from sun-dried ingredients.
+                        </p>
+                        <a href="#" class="btn-text">Discover <span class="arrow">→</span></a>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="product-card glass-morphism fade-up delay-4">
+                    <div class="product-image-wrapper">
+                        <span class="organic-badge">Traditional</span>
+                        <img src="assets/download .png" alt="Traditional Roasted Flour Products" loading="lazy">
+                    </div>
+                    <div class="product-info">
+                        <h3><span class="accent-text">Roasted</span> Grains</h3>
+                        <p>Perfectly roasted flour products for traditional Kerala delicacies and daily use.</p>
+                        <a href="#" class="btn-text">Discover <span class="arrow">→</span></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Process Storytelling Section -->
+    <section class="process-section dark-section" id="process">
+        <div class="container">
+            <div class="section-header reveal-on-scroll">
+                <span class="small-label text-center" style="display: block; margin-bottom: 10px;">THE PROCESS</span>
+                <h2 class="cinematic-title-medium text-center text-white">From <span class="accent-text">harvest</span>
+                    to home.</h2>
+            </div>
+
+            <div class="timeline-container">
+                <div class="timeline-step fade-up delay-1">
+                    <div class="step-number">01</div>
+                    <div class="step-content">
+                        <h3><span class="accent-text">Ingredient</span> Selection</h3>
+                        <p>We source only the finest sun-dried raw materials from local Kerala farmers.</p>
+                    </div>
+                </div>
+                <div class="timeline-step fade-up delay-2">
+                    <div class="step-number">02</div>
+                    <div class="step-content">
+                        <h3><span class="accent-text">Traditional</span> Grinding</h3>
+                        <p>Using rustic machinery that respects the authentic texture and heat-sensitive nutrients.</p>
+                    </div>
+                </div>
+                <div class="timeline-step fade-up delay-3">
+                    <div class="step-number">03</div>
+                    <div class="step-content">
+                        <h3><span class="accent-text">Slow</span> Extraction</h3>
+                        <p>Natural processing methods that lock in the rich aroma and pure essence of the ingredients.
+                        </p>
+                    </div>
+                </div>
+                <div class="timeline-step fade-up delay-4">
+                    <div class="step-number">04</div>
+                    <div class="step-content">
+                        <h3><span class="accent-text">Hygienic</span> Packaging</h3>
+                        <p>FSSAI-certified sterile packing ensuring absolute safety and lasting freshness.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="why-choose-us" id="features">
+        <div class="container">
+            <h2 class="cinematic-title-medium text-center text-black">The <span class="accent-text">Straight
+                    Way</span>
+                Promise.
+            </h2>
+            <div class="features-grid">
+                <div class="feature-card fade-up delay-1">
+                    <h4><span class="accent-text">Traditional</span> Kerala Methods</h4>
+                    <p>Authentic processing that honors generational wisdom.</p>
+                </div>
+                <div class="feature-card fade-up delay-2">
+                    <h4><span class="accent-text">Pure</span> Natural Ingredients</h4>
+                    <p>Zero additives, preservatives, or artificial colors.</p>
+                </div>
+                <div class="feature-card fade-up delay-3">
+                    <h4><span class="accent-text">Hygienic</span> Production</h4>
+                    <p>Spotless facilities meeting modern safety standards.</p>
+                </div>
+                <div class="feature-card fade-up delay-4">
+                    <h4><span class="accent-text">Fresh</span> Daily Milling</h4>
+                    <p>Produced fresh every single day for optimal quality.</p>
+                </div>
+                <div class="feature-card fade-up delay-1">
+                    <h4><span class="accent-text">Rich</span> Aroma Preservation</h4>
+                    <p>Cold-pressed and slow-ground to protect delicate flavors.</p>
+                </div>
+                <div class="feature-card fade-up delay-2">
+                    <h4><span class="accent-text">Trusted</span> Local Business</h4>
+                    <p>A pillar of the Karulai community with 4.6 star ratings.</p>
+                </div>
+                <div class="feature-card fade-up delay-3">
+                    <h4><span class="accent-text">FSSAI</span> Certified</h4>
+                    <p>Fully licensed and compliant with national food safety.</p>
+                </div>
+                <div class="feature-card fade-up delay-4">
+                    <h4><span class="accent-text">Premium</span> Quality</h4>
+                    <p>Uncompromising standards in every single batch.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery-section dark-section" id="gallery">
+        <div class="container">
+            <h2 class="cinematic-title-medium reveal-on-scroll">Inside the <span class="accent-text">Mill</span></h2>
+            <div class="masonry-gallery">
+                <div class="gallery-item large fade-up delay-1">
+                    <img src="assets/gallery_mill.png" alt="Traditional Kerala Oil Mill Interior" loading="lazy">
+                    <div class="gallery-overlay">Traditional Machinery</div>
+                </div>
+                <div class="gallery-item fade-up delay-2">
+                    <img src="assets/gallery_packaging.png" alt="Hygienic Product Packaging" loading="lazy">
+                    <div class="gallery-overlay">Hygienic Packaging</div>
+                </div>
+                <div class="gallery-item fade-up delay-3">
+                    <img src="assets/gallery_raw_materials.png" alt="Finest Natural Ingredients" loading="lazy">
+                    <div class="gallery-overlay">Finest Ingredients</div>
+                </div>
+                <div class="gallery-item wide fade-up delay-4">
+                    <img src="assets/coconut_oil_premium.png" alt="Premium Coconut Oil Extraction" loading="lazy">
+                    <div class="gallery-overlay">Premium Extraction</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section" id="faq">
+        <div class="container faq-container">
+            <div class="faq-left fade-right">
+                <span class="small-label">SUPPORT</span>
+                <h2 class="cinematic-title-medium">Common<br><span class="accent-text">Questions</span></h2>
+                <p class="subtitle">Everything you need to know about our products and processes.</p>
+            </div>
+            <div class="faq-right fade-left">
+                <div class="accordion">
+                    <div class="accordion-item">
+                        <button class="accordion-header" aria-expanded="false">How are your products processed? <span
+                                class="icon">+</span></button>
+                        <div class="accordion-content">
+                            <p>We use a blend of traditional Kerala machinery and modern hygienic stainless-steel
+                                equipment to ensure authentic texture without compromising food safety.</p>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <button class="accordion-header" aria-expanded="false">Are your ingredients 100% natural? <span
+                                class="icon">+</span></button>
+                        <div class="accordion-content">
+                            <p>Absolutely. We source sun-dried raw materials locally and never use additives,
+                                preservatives, or artificial colors in any of our products.</p>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <button class="accordion-header" aria-expanded="false">Is the coconut oil cold-pressed? <span
+                                class="icon">+</span></button>
+                        <div class="accordion-content">
+                            <p>Yes, we utilize extraction methods that minimize heat, locking in the natural nutrients,
+                                aroma, and pure essence of the coconut.</p>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <button class="accordion-header" aria-expanded="false">Do you offer bulk orders? <span
+                                class="icon">+</span></button>
+                        <div class="accordion-content">
+                            <p>We do accommodate bulk orders for local businesses and events. Please contact us directly
+                                via WhatsApp or phone to discuss your requirements.</p>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <button class="accordion-header" aria-expanded="false">What are your business timings? <span
+                                class="icon">+</span></button>
+                        <div class="accordion-content">
+                            <p>We are open Monday to Saturday until 6:00 PM. You can visit our mill in Karulai,
+                                Malappuram during business hours to purchase fresh products.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section dark-section" id="testimonials">
+        <div class="container">
+            <h2 class="cinematic-title-medium text-center text-white reveal-on-scroll">Community <span
+                    class="accent-text">Trust</span></h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card glass-morphism fade-up delay-1">
+                    <div class="stars">★★★★★</div>
+                    <p>"The purest coconut oil I have ever used. You can instantly smell the authentic Kerala aroma the
+                        moment you open the bottle."</p>
+                    <span class="author">Local Customer, Karulai</span>
+                </div>
+                <div class="testimonial-card glass-morphism fade-up delay-2">
+                    <div class="stars">★★★★★</div>
+                    <p>"Their freshly milled wheat flour makes the softest chapatis. I highly appreciate their extremely
+                        hygienic processing area."</p>
+                    <span class="author">Verified Buyer</span>
+                </div>
+                <div class="testimonial-card glass-morphism fade-up delay-3">
+                    <div class="stars">★★★★★</div>
+                    <p>"The best spice powders in Malappuram. The chilli and turmeric powders are vibrant, pure, and
+                        have zero adulteration."</p>
+                    <span class="author">Regular Customer</span>
+                </div>
+            </div>
+            <div class="rating-summary text-center fade-up delay-4" style="margin-top: 50px;">
+                <span class="rating-score text-white" style="font-size: 3rem; font-weight: 600;">4.6</span>
+                <div class="stars" style="font-size: 1.5rem;">★★★★★</div>
+                <p class="text-white" style="opacity: 0.7;">Based on verified community ratings</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <div class="contact-card glass-morphism reveal-on-scroll">
+                <div class="contact-info">
+                    <h2 class="cinematic-title-medium text-white">Experience <span class="accent-text">purity</span>
+                        today.</h2>
+                    <p class="subtitle text-white">Visit our facility or get in touch for fresh daily products.</p>
+
+                    <div class="contact-details">
+                        <div class="detail-item">
+                            <span class="detail-label">Location</span>
+                            <p>Straight Way Oil & Flour Mill<br>Karulai, Malappuram, Kerala</p>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Hours</span>
+                            <p>Open Daily until 6:00 PM</p>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Phone</span>
+                            <p>+91 8714 348 348<br>+91 7025 685 589<br>+91 9947 592 623</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-actions">
+                        <a href="tel:+918714348348" class="btn btn-glow-large">Call Now</a>
+                        <a href="https://wa.me/918714348348" class="btn btn-outline-large text-white">WhatsApp Us</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <div class="logo"><span class="accent-text" style="font-size: 1.4em;">Straight</span> Way</div>
+                <p>Premium Kerala flour mill and coconut oil extractor based in Karulai. FSSAI Licensed.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Explore</h4>
+                <a href="about.html">About Us</a>
+                <a href="#products">Products</a>
+                <a href="#process">The Process</a>
+                <a href="#gallery">Gallery</a>
+            </div>
+            <div class="footer-links">
+                <h4>Support</h4>
+                <a href="#faq">FAQ</a>
+                <a href="#contact">Contact</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 Straight Way Oil & Flour Mill. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
